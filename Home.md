@@ -4,6 +4,9 @@ This plugin is an implementation of the EditorVCSInterface API for Git users.
 
 # Installation
 1. Download the latest release from the [Git addon GDNative plugin repository](https://github.com/IronicallySerious/godot-git-plugin/releases). Extract the contents in the root of your Godot project folder. Make sure the bin/ folder is in the root directory of your project.
+
+> Note: Currently this plugin is only built for Linux and Windows 64 bit. Mac builds are being arranged.
+
 2. Open your project using the Godot Project manager.
 
 # Usage
