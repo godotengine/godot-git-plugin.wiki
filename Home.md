@@ -1,13 +1,21 @@
 # Git Plugin for Godot Engine
 
-This plugin is an implementation of the EditorVCSInterface API for Git users.
+This plugin lets you interact with Git without leaving the Godot 3.2 editor.
+
+# Features
+Git plugin provides Godot 3.2 Editor with the backend hooks to:
+* View diffs for files already committed in Git
+* Stage files to commit
+* Commit files to Git
 
 # Installation
-1. Download the latest release from the [Git addon GDNative plugin repository](https://github.com/IronicallySerious/godot-git-plugin/releases). Extract the contents in the root of your Godot project folder. Make sure the bin/ folder is in the root directory of your project.
+1. [Download the latest release](https://github.com/godot/godot-git-plugin/releases). 
+
+2. Extract the .zip contents in the root directory of your Godot project folder. **Make sure the .zip contents are in the root directory of your project. Otherwise, Godot will not be able to recognize this plugin.**
+
+3. Open your project using the Godot Project manager.
 
 > Note: Currently this plugin is only built for Linux and Windows 64 bit. Mac builds are being arranged.
-
-2. Open your project using the Godot Project manager.
 
 # Usage
 When the project loads up, you are greeted with the Godot editor that you know and love. However, you now have the option to set up a VCS addon from the editor.
