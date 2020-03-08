@@ -11,6 +11,8 @@ Git plugin provides Godot 3.2 Editor with the backend hooks to:
 # Installation
 1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases). 
 
+2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
+
 2. Extract the .zip contents in the root directory of your Godot project folder. **Make sure the .zip contents are in the root directory of your project. Otherwise, Godot will not be able to recognize this plugin.**
 
 3. Open your project using the Godot Project manager.
