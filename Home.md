@@ -8,6 +8,15 @@ Git plugin provides Godot 3.2 Editor with the backend hooks to:
 * Stage files to commit
 * Commit files to Git
 
+# Prerequisites
+* Git (install from https://www.git-scm.com/)
+* Configured username and email in Git
+
+```shell
+$ git config --global user.name "your name"
+$ git config --global user.email your@email.com
+```
+
 # Installation
 1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases). 
 
