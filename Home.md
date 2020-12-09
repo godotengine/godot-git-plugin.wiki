@@ -26,26 +26,24 @@ $ git config --global user.email your@email.com
 
 3. Open your project using the Godot Project manager.
 
-> Note: Currently this plugin is only built for Linux and Windows 64 bit. Mac builds are being arranged.
-
 # Usage
-When the project loads up, you are greeted with the Godot editor that you know and love. However, you now have the option to set up a VCS addon from the editor.
+When the project loads up, you are greeted with the Godot editor that you know and love. However, you now have the option to set up a VCS plugin from the editor.
 
 1. Open `Project` > `Version Control`. Select `Set Up Version Control`.
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/008.png)
 
-2. A popup will ask you which VCS addon would you like to use. In our case we are using Git, so select `GitAPI` from the drop-down menu. Then click `Initialize` and close the popup.
+2. A popup will ask you which VCS plugin would you like to use. In our case we are using Git, so select `GitAPI` from the drop-down menu. Then click `Initialize` and close the popup.
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/009.png)
 
-_If you are not able to see a `GitAPI` option then this means that you don't have the addon binaries present in your project folder._
+_If you are not able to see a `GitAPI` option then this means that you don't have the `git_api.gdn*` files present in your project folder._
 
-3. Open the `Commit` tab that you may see alongside the `Inspector` and `Node` tabs. At first, you will see that every file in the project folder is counted as a new addition to the repository since we have started from a VCS-less project. If you already have Git running on your project then the addon should be able to just use your existing repository. 
+3. Open the `Commit` tab that you may see alongside the `Inspector` and `Node` tabs. At first, you will see that every file in the project folder is counted as a new addition to the repository since we have started from a VCS-less project. If you already have Git running on your project then the plugin should be able to just use your existing repository. 
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/010.png)
 
-* The `.gitignore` and `.gitattributes` are Git specific configuration files and creating them in the project folder is handled by the Git addon, without consult from the Godot editor. You can edit them afterwards for a customized Git experience. If you are using an existing Git repository then the Git Addon will use your existing Git configuration files by default.
+* The `.gitignore` and `.gitattributes` are Git specific configuration files and creating them in the project folder is handled by the Git plugin, without consult from the Godot editor. You can edit them afterwards for a customized Git experience. If you are using an existing Git repository then the Git plugin will use your existing Git configuration files by default.
 
 * To manually enforce a change in the project files, we have also provided a `Refresh` button that detects changes manually. If your file change is not showing up in the staging area, then consider checking `.gitignore` to see if your file has been ignored by Git in the first place. 
 
@@ -69,7 +67,7 @@ You may also notice that the number of staged files is also reported. This is fo
 
 7. After clicking `Commit Changes` you can start working on the next version of your project!
 
-8. When you are done, you can choose to shut down the VCS API with the selected addon by selecting `Project` > `Version Control` > `Shut Down Version Control`. This will take away the VCS integration related GUI and return you to the normal state of the editor without the VCS integration.
+8. When you are done, you can choose to shut down the VCS API with the selected plugin by selecting `Project` > `Version Control` > `Shut Down Version Control`. This will take away the VCS integration-related GUI and return you to the normal state of the editor without the VCS integration.
 
 # Useful features
 
