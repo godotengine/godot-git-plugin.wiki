@@ -19,7 +19,7 @@ $ git config --global user.email your@email.com
 
 # Installation
 
-*[**Note:** On macOS, the Apple M1 architecture is not supported yet.](https://github.com/godotengine/godot-git-plugin/issues/68) You may be able to use this plugin by forcing Rosetta emulation on Godot, but this may reduce the application performance noticeably.*
+*[**Note:** On macOS, the Apple Silicon architecture is not supported yet.](https://github.com/godotengine/godot-git-plugin/issues/68) You may be able to use this plugin by forcing Rosetta emulation on Godot, but this may reduce the application performance noticeably.*
 
 1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases).
 
