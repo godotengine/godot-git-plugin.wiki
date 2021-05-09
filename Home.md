@@ -1,14 +1,14 @@
 # Git Plugin for Godot Engine
 
-This plugin lets you interact with Git without leaving the Godot 3.2 editor.
+This plugin lets you interact with Git without leaving the Godot 3.x editor.
 
-# Features
-Git plugin provides Godot 3.2 Editor with the backend hooks to:
+## Features
+Git plugin provides the Godot 3.x editor with the backend hooks to:
 * View diffs for files already committed in Git
 * Stage files to commit
 * Commit files to Git
 
-# Prerequisites
+## Prerequisites
 * Git (install from https://www.git-scm.com/)
 * Configured username and email in Git
 
@@ -18,7 +18,10 @@ $ git config --global user.email your@email.com
 ```
 
 # Installation
-1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases). 
+
+[**Note:** On macOS, the Apple M1 architecture is not supported yet.](https://github.com/godotengine/godot-git-plugin/issues/68) You may be able to use this plugin by forcing Rosetta emulation on Godot, but this may reduce the application performance noticeably.
+
+1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases).
 
 2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
@@ -69,13 +72,13 @@ You may also notice that the number of staged files is also reported. This is fo
 
 8. When you are done, you can choose to shut down the VCS API with the selected plugin by selecting `Project` > `Version Control` > `Shut Down Version Control`. This will take away the VCS integration-related GUI and return you to the normal state of the editor without the VCS integration.
 
-# Useful features
+## Useful features
 
-## Stage Status
+### Stage Status
 
 At every Git index change, you are notified of the number of files in the stage, the number of files committed and any errors that you may like to fix before committing the next version in history.
 
-## Diff Viewer
+### Diff Viewer
 
 You would have also noticed the `Version Control` dock at the bottom of the Godot Editor.
 
@@ -92,4 +95,3 @@ Clicking the file name in the Staging Area will show us the following diff.
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/016.png)
 
 The diff area also has a manual refresh button on the top right of the Version Control panel to refresh the diff if you feel your changes have not been reflected in the diff shown.
-
