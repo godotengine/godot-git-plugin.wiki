@@ -23,7 +23,7 @@ $ git config --global user.email your@email.com
 
 2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
-2. Extract the .zip contents and copy the contents under the `res://addons/` directory of your Godot project.
+2. Extract the .zip contents under the `res://addons/` directory of your Godot project.
 
 3. Open your project using the Godot Project manager.
 
