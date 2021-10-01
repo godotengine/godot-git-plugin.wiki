@@ -38,7 +38,7 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/009.png)
 
-_If you are not able to see a `GitAPI` option then this means that you don't have the `git_api.gdn*` files present in your project folder._
+_If you are not able to see a `GitAPI` option then check if you copied the correct folder to `res://addons/` according to the installation instructions._
 
 3. Open the `Commit` tab that you may see alongside the `Inspector` and `Node` tabs. At first, you will see that every file in the project folder is counted as a new addition to the repository since we have started from a VCS-less project. If you already have Git running on your project then the plugin should be able to just use your existing repository. 
 
