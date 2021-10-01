@@ -9,8 +9,8 @@ Git plugin provides the Godot 3.x editor with the backend hooks to:
 * Commit files to Git
 
 ## Prerequisites
-* Git (install from https://www.git-scm.com/)
-* Configured username and email in Git
+* Install Git from https://www.git-scm.com/ and add it to PATH
+* Configure your username and email in Git
 
 ```shell
 $ git config --global user.name "your name"
