@@ -19,8 +19,6 @@ $ git config --global user.email your@email.com
 
 # Installation
 
-*[**Note:** On macOS, the Apple Silicon architecture is not supported yet.](https://github.com/godotengine/godot-git-plugin/issues/68) You may be able to use this plugin by forcing Rosetta emulation on Godot, but this may reduce the application performance noticeably.*
-
 1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases).
 
 2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
