@@ -25,7 +25,7 @@ You can install this plugin from the Godot Asset Library [here](https://godoteng
 
 2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
-2. Extract the .zip contents under the `res://addons/` directory of your Godot project.
+2. Extract the .zip contents under the `res://addons/` directory of your Godot project. Please ensure that the plugin does not get extracted inside `res://addons/godot-git-plugin-vx.x.x/godot-git-plugin`, the plugin requires itself to be kept at `res://addons/godot-git-plugin`. Otherwise, you can see an error like [this](https://github.com/godotengine/godot-git-plugin/issues/82).
 
 3. Open your project using the Godot Project manager.
 
