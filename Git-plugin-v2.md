@@ -1,11 +1,3 @@
-## Features
-Git plugin provides the Godot 3.x editor with the backend hooks to:
-* View diffs for files and commits in Git
-* Stage and unstage files
-* Commit changes to Git
-* Push/pull/fetch new changes to a Git remote (e.g. a Github repository) with HTTPS or SSH transport
-* Commit history display along with author and other metadata
-
 ## Prerequisites
 * Install Git from https://www.git-scm.com/
 * Configure your username and email in Git
@@ -34,64 +26,41 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 1. Open `Project` > `Version Control`. Select `Set Up Version Control`.
 
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/008.png)
+![](https://user-images.githubusercontent.com/31801364/149372009-d4411459-76e1-452d-8a4e-15f921d29b92.png)
 
-2. A popup will ask you which VCS plugin would you like to use. In our case we are using Git, so select `GitAPI` from the drop-down menu. Then click `Initialize` and close the popup.
+2. A popup will ask you which VCS plugin would you like to use. In our case we are using Git, so select `GitAPI` from the drop-down menu. Then click `Initialize`, and optionally enter your remote details to use the network features of this plugin, and then click `Apply`.
 
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/009.png)
+![](https://user-images.githubusercontent.com/31801364/149372337-1463f71f-3a10-47e2-a205-473622de36b3.png)
 
 _If you are not able to see a `GitAPI` option then check if you copied the correct folder to `res://addons/` according to the installation instructions._
 
-3. Open the `Commit` tab that you may see alongside the `Inspector` and `Node` tabs. At first, you will see that every file in the project folder is counted as a new addition to the repository since we have started from a VCS-less project. If you already have Git running on your project then the plugin should be able to just use your existing repository. 
+## Features
+Git plugin provides the Godot 3.x editor with the backend hooks to:
 
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/010.png)
+* View diffs for files and commits in Git. Both unified and split views are supported by the Godot editor.
 
-* The `.gitignore` and `.gitattributes` are Git specific configuration files and creating them in the project folder is handled by the Git plugin, without consult from the Godot editor. You can edit them afterwards for a customized Git experience. If you are using an existing Git repository then the Git plugin will use your existing Git configuration files by default.
+![](https://user-images.githubusercontent.com/31801364/149373046-1ee64866-ff05-4684-a2d0-5f7ebce4883d.png)
 
-* To manually enforce a change in the project files, we have also provided a `Refresh` button that detects changes manually. If your file change is not showing up in the staging area, then consider checking `.gitignore` to see if your file has been ignored by Git in the first place. 
+![](https://user-images.githubusercontent.com/31801364/149373175-8bd246bd-6f51-4da3-8815-0a429c3f8d38.png)
 
-4. Stage the files that you would like to commit in the next version by checking the required files and clicking `Stage Selected`. If you are working in a new Git repository then `Stage All` will stage all the files present in the staging area. 
+* Stage and unstage files. Double click the file names to move them from staged to unstaged area or vice-versa.
 
-5. After staging, the staging area will acknowledge the file changes with a green tick.
+![](https://user-images.githubusercontent.com/31801364/149372527-32e68b5a-e86c-4449-90f6-99bf74b3d52d.png)
 
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/011.png)
+* Commit changes to Git
 
-Alternatively, if you would like to not stage `default_env.tres` (for example) then you should be able to just uncheck `default_env.tres` and press `Stage Selected`. Thus, you may get a view similar to the one below.
+![](https://user-images.githubusercontent.com/31801364/149372793-15be5c9d-3490-4a7e-93b5-93e6c26f94ca.png)
 
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/012.png)
+![](https://user-images.githubusercontent.com/31801364/149372878-657df600-0063-4d12-9f95-71e39da7fff4.png)
 
-This way, `default_env.tres` will not get committed in the next version.
+* Branches, use multiple remotes and push/pull/fetch new changes to a Git remote (e.g. a Github repository) with HTTPS or SSH transport.
 
-6. Add a nice commit message and click `Commit Changes`.
+![](https://user-images.githubusercontent.com/31801364/149374561-6c07afe1-14f0-4010-bbe8-96f429e51a24.png)
 
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/013.png)
+![](https://user-images.githubusercontent.com/31801364/149373347-347c9f09-f998-4a4c-ad89-3ed968cdf7da.png)
 
-You may also notice that the number of staged files is also reported. This is for your utility where you may like to confirm if you are committing the correct project files.
+![](https://user-images.githubusercontent.com/31801364/149373416-1d973f28-a11b-4a7a-82c6-02ea54be671f.png)
 
-7. After clicking `Commit Changes` you can start working on the next version of your project!
+* Commit history along with author and other metadata
 
-8. When you are done, you can choose to shut down the VCS API with the selected plugin by selecting `Project` > `Version Control` > `Shut Down Version Control`. This will take away the VCS integration-related GUI and return you to the normal state of the editor without the VCS integration.
-
-## Useful features
-
-### Stage Status
-
-At every Git index change, you are notified of the number of files in the stage, the number of files committed and any errors that you may like to fix before committing the next version in history.
-
-### Diff Viewer
-
-You would have also noticed the `Version Control` dock at the bottom of the Godot Editor.
-
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/014.png)
-
-While staging files to the next version, you can view the file changes in the diff viewer. Just click on the file name in the Staging Area and you will see the diff appear in the bottom Version Control dock. Git doesn't show a diff for new files, thus to test this you will have to commit a file first before making changes to it. 
-
-For example, let's say we committed `new_script.gd` once, and then made some changes to it. After saving the changes, we shall see the following view.
-
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/015.png)
-
-Clicking the file name in the Staging Area will show us the following diff.
-
-![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/016.png)
-
-The diff area also has a manual refresh button on the top right of the Version Control panel to refresh the diff if you feel your changes have not been reflected in the diff shown.
+![](https://user-images.githubusercontent.com/31801364/149372878-657df600-0063-4d12-9f95-71e39da7fff4.png)
