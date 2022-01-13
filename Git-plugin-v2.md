@@ -1,4 +1,4 @@
-## Prerequisites
+# Prerequisites
 * Install Git from https://www.git-scm.com/
 * Configure your username and email in Git
 
