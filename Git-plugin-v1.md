@@ -1,10 +1,10 @@
-## Features
+# Features
 Git plugin provides the Godot editor with the backend hooks to:
 * View diffs for files already committed in Git
 * Stage files to commit
 * Commit files to Git
 
-## Prerequisites
+# Prerequisites
 * Install Git from https://www.git-scm.com/
 * Configure your username and email in Git
 
