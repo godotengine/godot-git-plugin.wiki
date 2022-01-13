@@ -1,7 +1,3 @@
-# Git Plugin for Godot Engine
-
-This plugin lets you interact with Git without leaving the Godot 3.x editor.
-
 ## Features
 Git plugin provides the Godot 3.x editor with the backend hooks to:
 * View diffs for files already committed in Git
