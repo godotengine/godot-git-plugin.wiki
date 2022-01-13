@@ -53,7 +53,7 @@ Git plugin provides the Godot 3.x editor with the backend hooks to:
 
 ![](https://user-images.githubusercontent.com/31801364/149372878-657df600-0063-4d12-9f95-71e39da7fff4.png)
 
-* Branches, use multiple remotes and push/pull/fetch new changes to a Git remote (e.g. a Github repository) with HTTPS or SSH transport.
+* Branches, use multiple remotes and push/pull/fetch new changes to a Git remote (e.g. a Github repository) with HTTPS or SSH transport. Performing network operations may freeze the editor while the network operation is complete. You can watch the console logs to view the progress of the network operations.
 
 ![](https://user-images.githubusercontent.com/31801364/149374561-6c07afe1-14f0-4010-bbe8-96f429e51a24.png)
 
