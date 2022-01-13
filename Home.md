@@ -25,9 +25,11 @@ You can install this plugin from the Godot Asset Library [here](https://godoteng
 
 2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
-2. Extract the .zip contents under the `res://addons/` directory of your Godot project. Please ensure that the plugin does not get extracted inside `res://addons/godot-git-plugin-vx.x.x/godot-git-plugin`, the plugin requires itself to be kept at `res://addons/godot-git-plugin`. 
+3. MacOS users may need to perform a one-time workaround as described [here](https://github.com/godotengine/godot-git-plugin/issues/58#issuecomment-793451881) to be able to load the plugin in Godot.
 
-3. Open your project using the Godot Project manager.
+4. Extract the .zip contents under the `res://addons/` directory of your Godot project. Please ensure that the plugin does not get extracted inside `res://addons/godot-git-plugin-vx.x.x/godot-git-plugin`, the plugin requires itself to be kept at `res://addons/godot-git-plugin`. 
+
+5. Open your project using the Godot Project manager.
 
 # Usage
 When the project loads up, you are greeted with the Godot editor that you know and love. However, you now have the option to set up a VCS plugin from the editor.
