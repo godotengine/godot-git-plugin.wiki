@@ -1,5 +1,5 @@
 ## Features
-Git plugin provides the Godot 3.x editor with the backend hooks to:
+Git plugin provides the Godot editor with the backend hooks to:
 * View diffs for files already committed in Git
 * Stage files to commit
 * Commit files to Git
