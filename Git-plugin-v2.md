@@ -34,7 +34,7 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 _If you are not able to see a `GitAPI` option then check if you copied the correct folder to `res://addons/` according to the installation instructions._
 
-## Features
+# Features
 Git plugin provides the Godot 3.x editor with the backend hooks to:
 
 * View diffs for files and commits in Git. Both unified and split views are supported by the Godot editor.
