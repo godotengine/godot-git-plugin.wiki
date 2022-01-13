@@ -43,7 +43,7 @@ Git plugin provides the Godot 3.x editor with the backend hooks to:
 
 ![](https://user-images.githubusercontent.com/31801364/149373175-8bd246bd-6f51-4da3-8815-0a429c3f8d38.png)
 
-* Stage and unstage files. Double click the file names to move them from staged to unstaged area or vice-versa.
+* Stage and unstage files. Double click the file names to move them from the staged to the unstaged area or vice-versa.
 
 ![](https://user-images.githubusercontent.com/31801364/149372527-32e68b5a-e86c-4449-90f6-99bf74b3d52d.png)
 
