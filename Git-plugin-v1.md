@@ -44,11 +44,11 @@ _If you are not able to see a `GitAPI` option then check if you copied the corre
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/010.png)
 
-* The `.gitignore` and `.gitattributes` are Git specific configuration files and creating them in the project folder is handled by the Git plugin, without consult from the Godot editor. You can edit them afterwards for a customized Git experience. If you are using an existing Git repository then the Git plugin will use your existing Git configuration files by default.
+* The `.gitignore` and `.gitattributes` are Git specific configuration files and creating them in the project folder is handled by the Git plugin, without any consultation from the Godot editor. You can edit them afterwards for a customized Git experience. If you are using an existing Git repository then the Git plugin will use your existing Git configuration files by default.
 
 * To manually enforce a change in the project files, we have also provided a `Refresh` button that detects changes manually. If your file change is not showing up in the staging area, then consider checking `.gitignore` to see if your file has been ignored by Git in the first place. 
 
-4. Stage the files that you would like to commit in the next version by checking the required files and clicking `Stage Selected`. If you are working in a new Git repository then `Stage All` will stage all the files present in the staging area. 
+4. Stage the files that you would like to commit to in the next version by checking the required files and clicking `Stage Selected`. If you are working in a new Git repository then `Stage All` will stage all the files present in the staging area. 
 
 5. After staging, the staging area will acknowledge the file changes with a green tick.
 
