@@ -64,3 +64,29 @@ Git plugin provides the Godot editor with the backend hooks to:
 * Commit history along with author and other metadata
 
 ![](https://user-images.githubusercontent.com/31801364/149372878-657df600-0063-4d12-9f95-71e39da7fff4.png)
+
+# FAQs
+
+<details>
+  <summary>Why isn't my remote password/SSH passphrase getting saved in the editor?</summary>
+  
+  Currently, the Godot Editor will not save your passwords locally on disk to avoid exposing your passwords to malicious parties. All other remote login settings will be retained.
+</details>
+
+
+<details>
+  <summary>How to setup network features of this plugin?</summary>
+
+  After initializing the plugin, enter the remote login settings and hit Apply. You may want to ensure that your SSH public/private key files are having the appropriate permissions for this plugin to be able to load them in.
+
+  If you are using Github, HTTPS passwords will not work and they will need to be replaced with a Github PAT linked to your Github account. More information on creating a Github PAT is [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
+
+  Open the Commit tab and create a new remote with the SSH endpoint to your Git remote. It should look like the image below.
+
+  ![](https://user-images.githubusercontent.com/31801364/149619184-47c3cbb7-d0ad-4276-b17b-33996e912581.png)
+
+  Note the `git@github.com:<organization>/<repository>.git` format in the remote URL.
+
+  Now Godot should use your specified credentials while pushing new commits to this remote.
+
+</details>
