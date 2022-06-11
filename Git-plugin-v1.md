@@ -34,7 +34,7 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/008.png)
 
-2. A popup will ask you which VCS plugin would you like to use. In our case we are using Git, so select `GitAPI` from the drop-down menu. Then click `Initialize` and close the popup.
+2. A popup will ask you which VCS plugin would you like to use. In our case we are using Git, so select `GitAPI` from the drop-down menu. Then click `Initialize` and close the popup. The `.gitignore` and `.gitattributes` files that this plugin will automatically create are picked up from [here](https://github.com/github/gitignore/blob/main/Godot.gitignore).
 
 ![](https://raw.githubusercontent.com/IronicallySerious/gsoc-godot-vcs-devlogs/master/images/009.png)
 
