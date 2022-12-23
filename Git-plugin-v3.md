@@ -9,7 +9,7 @@ $ git config --global user.email your@email.com
 
 # Installation
 
-You can install this plugin from the Godot Asset Library [here](TODO) or you can use the manual process mentioned below.
+You can install this plugin from the Godot Asset Library [here](https://godotengine.org/asset-library/asset/6750) or you can use the manual process mentioned below.
 
 1. [Download the latest v3.x release](https://github.com/godotengine/godot-git-plugin/releases) (or [see below](#set-up-from-source) for installing from source).
 
