@@ -21,7 +21,7 @@ You can install this plugin from the Godot Asset Library [here](TODO) or you can
 
 5. Open your project using the Godot Project manager.
 
-**Note:** you do *not* need to manually enable the plugin in the project settings Plugins tab. In fact, you can't; that tab is for script-based plugins, GDExtension plugins load automatically.
+**Note:** you do *NOT* need to manually enable the plugin in the `Project > Project Settings > Plugins` tab. In fact, you can't; that tab is for script-based plugins, GDExtension plugins, like this one, will be loaded automatically.
 
 # Usage
 When the project loads up, you are greeted with the Godot editor that you know and love. However, you now have the option to set up a VCS plugin from the editor.
@@ -34,11 +34,11 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 ![image](https://user-images.githubusercontent.com/31801364/209392492-c572ca6f-7cd2-4952-b893-1b557486fef6.png)
 
-_If you are not able to see a `GitPlugin` option then check if you copied the correct folder to `res://addons/` according to the installation instructions._
+> If you are not able to see a `GitPlugin` option then check if you copied the correct folder to `res://addons/` according to the installation instructions.
 
 The `.gitignore` and `.gitattributes` files will be created automatically if not already present. Their contents are picked up from [here](https://github.com/github/gitignore/blob/main/Godot.gitignore).
 
-In case your Git repository root is not the same as your project's root, then the plugin should walk up your file system starting from the Godot project root to find the nearest Git repository in the file system hierarchy, and then use that repository to show VCS information in the editor. If this file system walk fails, then the plugin will create a new Git repository in your project's root directory.
+> In case your Git repository root is not the same as your project's root, then the plugin should detect the closest Git repository in the parent directories. If this file system walk fails, then the plugin will create a new Git repository in your project's root directory.
 
 # Features
 Git plugin provides the Godot editor with the backend hooks to:
@@ -46,14 +46,16 @@ Git plugin provides the Godot editor with the backend hooks to:
 * View diffs for files and commits in Git. Both unified and split views are supported by the Godot editor. Click on the file names or the commits to open their diffs.
 
 ![image](https://user-images.githubusercontent.com/31801364/209393325-d8da2c01-bbcf-4ddf-8f41-834457d46add.png)
+
 ![image](https://user-images.githubusercontent.com/31801364/209393097-7daeb710-72b3-4345-96c6-45ddcfc46f6e.png)
+
 ![image](https://user-images.githubusercontent.com/31801364/209393127-b23f7cfc-ae2a-4ee3-ad01-0c41559c92db.png)
 
 * Stage and unstage files. Double click on the file names to move them from the staged area to the unstaged area or vice-versa.
 
 ![image](https://user-images.githubusercontent.com/31801364/209393207-91da3946-7ed3-4af6-92bf-edfb88b10013.png)
 
-_If you can't find this panel, try making your right sidebar wider. The default layout of Godot 4.0 has this sidebar too narrow for the Commit panel to appear._
+> If you can't find this panel, try making your right sidebar wider. The default layout of Godot 4.0 has this sidebar too narrow for the Commit panel to appear.
 
 * Commit changes to Git.
 
@@ -61,7 +63,7 @@ _If you can't find this panel, try making your right sidebar wider. The default 
 
 ![image](https://user-images.githubusercontent.com/31801364/209393584-4697b046-bf69-4be3-b2d6-e4840ada1296.png)
 
-_Protip: Once you have written your commit message properly (use multiple lines if needed), you can then use `Ctrl+Enter` (CMD for macOS) to commit all staged files instantly or all unstaged files in case the staged area is empty. The `Commit` editor shortcut can be customized from the editor settings._
+> PROTIP: Once you have written your commit message properly (use multiple lines if needed), you can then use `Ctrl+Enter` (`CMD+Enter` for macOS) to commit all staged files instantly or all unstaged files in case the staged area is empty. The `Commit` editor shortcut can be customized from the editor settings.
 
 * Branches, use multiple remotes and push/pull/fetch new changes to a Git remote (e.g. a Github repository) with HTTPS or SSH transport. Performing network operations may freeze the editor till the network operation is complete, so you can watch the console logs to view their progress.
 
