@@ -21,7 +21,9 @@ You can install this plugin from the Godot Asset Library [here](https://godoteng
 
 5. Open your project using the Godot Project manager.
 
-**Note:** you do *NOT* need to manually enable the plugin in the `Project > Project Settings > Plugins` tab. In fact, you can't; that tab is for script-based plugins, GDExtension plugins, like this one, will be loaded automatically.
+> [!NOTE]
+>
+> You do **not** need to manually enable the plugin in the `Project > Project Settings > Plugins` tab. In fact, you can't; that tab is for script-based plugins, GDExtension plugins, like this one, will be loaded automatically.
 
 # Usage
 When the project loads up, you are greeted with the Godot editor that you know and love. However, you now have the option to set up a VCS plugin from the editor.
