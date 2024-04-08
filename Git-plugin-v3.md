@@ -38,6 +38,10 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 > If you are not able to see a `GitPlugin` option then check if you copied the correct folder to `res://addons/` according to the installation instructions.
 
+> [!WARNING]
+>
+> There are [known issues](https://github.com/godotengine/godot-git-plugin/issues/215) with SSH authentication, so consider using HTTPS with a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) as your password. (GitHub doesn't support using your actual password in HTTPS authentication anymore, so you must create a PAT.)
+
 The `.gitignore` and `.gitattributes` files will be created automatically if not already present. Their contents are picked up from [here](https://github.com/github/gitignore/blob/main/Godot.gitignore).
 
 > In case your Git repository root is not the same as your project's root, then the plugin should detect the closest Git repository in the parent directories. If this file system walk fails, then the plugin will create a new Git repository in your project's root directory.
