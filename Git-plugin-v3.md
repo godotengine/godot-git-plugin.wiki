@@ -42,6 +42,26 @@ When the project loads up, you are greeted with the Godot editor that you know a
 >
 > There are [known issues](https://github.com/godotengine/godot-git-plugin/issues/215) with SSH authentication, so consider using HTTPS with a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) as your password. (GitHub doesn't support using your actual password in HTTPS authentication anymore, so you must create a PAT.)
 
+<details>
+<summary>How to Make a Fine-grained Personal Access Token (PAT)</summary>
+
+1. Click your profile photo, and select **Settings** (near the bottom).
+2. Click **<> Developer Settings** in the left sidebar. (It’s the last option.)
+3. Click **Personal access tokens** in the left sidebar.
+4. Click **Fine-grained token**.
+5. Click **Generate new token**.
+6. **Name** it whatever project(s) for which you are making it.
+7. Set the **Expiration** for as long as you like. (We don’t recommend over 90 days).
+8. Make a note to yourself in the **Description** field. (We suggest, “Using the Godot GitHub plugin.”)
+9. Select **Only select repositories** under **Repository access**, 
+10. Click the **Select Repositories** dropdown button that just appeared, and select your repo(s). (You can add as many as you like.)
+11. Open **Repository permissions** under the **Permissions** header.
+12. Select **Read and Write** from the **Contents** dropdown.
+12. Click the green **Generate token** button at the bottom of the page.
+13. Copy your token and store it somewhere. (**You will need it every time you restart Godot.**) _You cannot come back to Git to see what it is later, and will have to make a new one if you lose this one._
+
+</details
+
 The `.gitignore` and `.gitattributes` files will be created automatically if not already present. Their contents are picked up from [here](https://github.com/github/gitignore/blob/main/Godot.gitignore).
 
 > In case your Git repository root is not the same as your project's root, then the plugin should detect the closest Git repository in the parent directories. If this file system walk fails, then the plugin will create a new Git repository in your project's root directory.
