@@ -160,7 +160,7 @@ Git plugin provides the Godot editor with the backend hooks to:
 To install from the project source:
 
 1. Actual build instructions are in `README.md`.
-2. The built plugin will be found at `demo/addons/godot-git-plugin`. Copy the entire folder into your project's `addons` folder, or if you don't have one yet, save time by copying `demo/addons` into your project.
+2. The built plugin will be found at `addons/godot-git-plugin`. Copy the entire folder into your project's `addons` folder, or if you don't have one yet, save time by copying `addons` into your project.
 3. Make sure you close the project (ideally the editor, to be safe) when installing or updating the plugin.
 
 </details>
