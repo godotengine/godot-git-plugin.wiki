@@ -40,7 +40,9 @@ When the project loads up, you are greeted with the Godot editor that you know a
 
 > [!WARNING]
 >
-> There are [known issues](https://github.com/godotengine/godot-git-plugin/issues/215) with SSH authentication, so consider using HTTPS with a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) as your password. (GitHub doesn't support using your actual password in HTTPS authentication anymore, so you must create a PAT.)
+> On versions 3.1.1 and prior of the Git plugin, there are [known issues](https://github.com/godotengine/godot-git-plugin/issues/215) with SSH authentication, so consider using HTTPS with a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) as your password. (GitHub doesn't support using your actual password in HTTPS authentication anymore, so you must create a PAT.)
+>
+> SSH authentication should work more reliably in 3.2.0 onwards.
 
 <details>
 <summary>How to Make a Fine-grained Personal Access Token (PAT)</summary>
