@@ -143,7 +143,7 @@ Git plugin provides the Godot editor with the backend hooks to:
 
   Other providers should work as well, but the instructions vary depending on the software. GitLab uses PATs as well, so it should be similar. But to be sure, check the provider's documentation. On the plugin side, you'll want to enter either a password or a token on the HTTPS password field.
 
-  SSH authentication will require the SSH service on the remote server to use DH key exchange algorithms. Our SSH library - [libssh2](https://www.[libssh2](https://www.libssh2.org/).org/) seems to only support `diffie-hellman-*` exchange algorithms for now.
+  SSH authentication will require the SSH service on the remote server to use DH key exchange algorithms. Our SSH library - [libssh2](https://www.libssh2.org/) seems to only support `diffie-hellman-*` exchange algorithms for now.
 
 </details>
 
