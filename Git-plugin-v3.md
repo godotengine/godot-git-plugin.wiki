@@ -69,7 +69,13 @@ The `.gitignore` and `.gitattributes` files will be created automatically if not
 > In case your Git repository root is not the same as your project's root, then the plugin should detect the closest Git repository in the parent directories. If this file system walk fails, then the plugin will create a new Git repository in your project's root directory.
 
 # Features
-Git plugin provides the Godot editor with the backend hooks to:
+
+Once a VCS is set up in Godot, two tabs will appear:
+
+- A **Commit** dock will appear next to the the Inspector dock.
+- A **Version Control** bottom panel will appear in the editor.
+
+The Git plugin provides the Godot editor with the backend hooks to:
 
 * View diffs for files and commits in Git. Both unified and split views are supported by the Godot editor. Click on the file names or the commits to open their diffs.
 
