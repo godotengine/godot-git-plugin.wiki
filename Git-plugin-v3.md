@@ -13,7 +13,7 @@ You can install this plugin from the Godot Asset Library [here](https://godoteng
 
 1. [Download the latest v3.x release](https://github.com/godotengine/godot-git-plugin/releases) (or [see below](#set-up-from-source) for installing from source).
 
-2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
+2. Windows users should ensure they have [the Visual C++ redistributable runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version) installed.
 
 3. MacOS users may need to perform a one-time workaround as described [here](https://github.com/godotengine/godot-git-plugin/issues/58#issuecomment-793451881) to be able to load the plugin in Godot.
 
