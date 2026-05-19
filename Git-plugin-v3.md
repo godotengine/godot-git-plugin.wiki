@@ -171,4 +171,12 @@ To install from the project source:
 2. The built plugin will be found at `addons/godot-git-plugin`. Copy the entire folder into your project's `addons` folder, or if you don't have one yet, save time by copying `addons` into your project.
 3. Make sure you close the project (ideally the editor, to be safe) when installing or updating the plugin.
 
-</details>
+# Uninstalling
+
+To safely uninstall the plugin:
+
+- Open the Project Settings and go to the **Version Control** section in the **General** pane.
+- Reset the values of `editor/version_control/plugin_name` and `editor/version_control/autoload_on_startup` to their defaults by clicking the revert icon next to their value.
+- Exit the editor.
+- Remove the `addons/godot-git-plugin/` folder from outside Godot, as it may crash the editor if done within the FileSystem dock.
+- Restart the editor.
